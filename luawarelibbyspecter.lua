@@ -3808,3 +3808,5 @@ do
         library:Initialize()
     end
 end
+
+return library
